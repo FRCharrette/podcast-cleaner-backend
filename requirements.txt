@@ -1,0 +1,5 @@
+flask==3.0.3
+faster-whisper==1.0.3
+pydub==0.25.1
+imageio-ffmpeg==0.5.1
+gunicorn==22.0.0
